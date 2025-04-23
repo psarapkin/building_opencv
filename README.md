@@ -112,6 +112,8 @@ So, the final command to configure cmake build is:
 cmake -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-5.x/modules -DCMAKE_INSTALL_PREFIX=<path to install OpenCV> -DWITH_QT=OFF -DWITH_OPENGL=ON -DWITH_CUDA=ON -DOPENCV_CMAKE_CUDA_DEBUG=1 -DOPENCV_CUDA_DETECTION_NVCC_FLAGS="-ccbin;/usr/bin/gcc-13.2" -DCUDA_VERBOSE_BUILD=ON ../opencv-5.x 
 ```
 
+UPD: With newer versions of CUDA Toolkit (12.8 Toolkit 1 in my case) - there is a bug in trigonometric functions. Here is a link with a patch - https://forums.developer.nvidia.com/t/error-exception-specification-is-incompatible-for-cospi-sinpi-cospif-sinpif-with-glibc-2-41/323591/3
+
 Look at this command. I switched off Qt, and I don't have path to VTK_DIR, cause I couldn't build it with CUDA. 
 
 After that we run
