@@ -132,3 +132,8 @@ nvcc error   : '"$CICC_PATH/cicc"' core dumped
 
 It seems the process doesn't have enough memory... But, I have 128Gb... It looks ridiculous but it took place)) 
 
+
+----------------UPD 20.06.2025
+Sometime ago I got the problems with building opencv with QT. There is some bug with cmake instructions which generates redunant symbol - ">". So, from some time I build OpenCV without QT. 
+Well, the problem might be because I have qt installed in system via command to install ALL - "sudo dnf install qt5* qt6*" - I don't know. But even if that, I think that doesn't might be the reason to have an build-error.
+
