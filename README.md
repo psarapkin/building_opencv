@@ -140,5 +140,6 @@ Well, the problem might be because I have qt installed in system via command to 
 
 ----------------UPD 29.11.2026 
 Latest build command
-
+```
 cmake -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-5.x/modules -DCMAKE_INSTALL_PREFIX=<install_dir_with_onnx> -DWITH_QT=ON -DWITH_OPENGL=ON -DWITH_VULKAN=ON -DWITH_CUDA=OFF -DVTK_DIR=<vtk_build_dir> -DWITH_ONNX=ON -DHARFBUZZ_INCLUDE_DIR=/usr/local/include/harfbuzz -DHARFBUZZ_LIBRARY=/usr/local/lib/libharfbuzz.so -DBLAS_LIBRARIES=/usr/lib/x86_64-linux-gnu/libopenblas.so -DLAPACK_LIBRARIES=/usr/lib/x86_64-linux-gnu/libopenblas.so  ../opencv-5.x
+```
